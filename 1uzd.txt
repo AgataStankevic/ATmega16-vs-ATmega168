@@ -1,28 +1,28 @@
+What was the elementary base of a computer/processor (relays,
+vacuum tubes (aka thermoionic valves), transistors, magnetic cores,
+integrated circuits (ICs) – were they hybrid, low scale integration,
+Large Scale Integration (LSI), Very Large Scale Integration (VLSI),
+modern microprocessors)? What where the physical characteristics of
+the equipment (weight, size, power consumption)?
+
 ATmega16 and ATmega168
 
-Both microcontrollers are 8-bit devices based on the AVR architecture. They are manufactured using CMOS technology. A single chip contains a processor, memory, and peripherals that allow communication with external devices.
+ATmega16 and ATmega168 are both 8-bit microcontrollers. They use AVR architecture and are made using CMOS technology. Each chip has a processor, memory and parts for connecting other devices.
 
 Size and weight
 
-The physical dimensions depend on the microcontroller package. The ATmega16 is available in 40-pin and 44-pin packages, while the ATmega168 is available in 28-pin and 32-pin packages.
+Their size depends on the package. ATmega16 comes in packages with 40 or 44 pins. ATmega168 comes with 28 or 32 pins.
 
-The 40-pin PDIP package of the ATmega16 measures approximately 52.58 × 13.97 mm and has a representative weight of 6.63 g. The 28-pin PDIP package of the ATmega168 measures approximately 34.80 × 7.49 mm and has a representative weight of 1.99 g.
+A 40-pin PDIP package for ATmega16 is about 52.58 × 13.97 mm and weighs about 6.63 g. A 28-pin PDIP package for ATmega168 is about 34.80 × 7.49 mm and weighs about 1.99 g.
 
-Therefore, the ATmega168 is approximately 70% lighter and has a 64.5% smaller package body area. However, the exact weight may vary depending on manufacturing conditions and materials.
+Comparing these two packages, the ATmega168 package is about 70% lighter. Its body area is about 64.5% smaller. The weight can vary between packages.
 
 Power consumption
 
-The ATmega16L, operating at a clock frequency of 1 MHz, a supply voltage of 3 V, and a temperature of 25°C, consumes approximately 1.1 mA of current, corresponding to a power consumption of 3.3 mW. In idle mode, it consumes approximately 0.35 mA, while in power-down mode, it consumes less than 1 µA.
+ATmega16L uses about 1.1 mA when running at 1 MHz, 3 V and 25°C. This is about 3.3 mW of power. In idle mode it uses about 0.35 mA, and in power-down mode less than 1 µA.
 
-These specifications apply to the low-voltage ATmega16L variant. The standard ATmega16 operates at a supply voltage of 4.5–5.5 V.
+These numbers are for ATmega16L. The standard ATmega16 needs 4.5–5.5 V.
 
-According to the 2006 datasheet, the ATmega168V, operating at a clock frequency of 1 MHz and a supply voltage of 1.8 V, consumes approximately 240 µA of current, corresponding to a power consumption of 0.432 mW.
+ATmega168V uses about 240 µA when running at 1 MHz and 1.8 V. This is about 0.432 mW of power.
 
-These values cannot be compared directly because they were obtained at different supply voltages. To make a fair comparison, both microcontrollers should be tested under identical voltage, clock frequency, temperature, operating mode, peripheral configuration, and workload conditions.
-
-References
-
-1. Atmel ATmega16(L) Datasheet, 2010: https://ww1.microchip.com/downloads/en/devicedoc/doc2466.pdf
-2. Atmel ATmega168 Datasheet, 2006: https://ptolemy.berkeley.edu/projects/chess/eecs124/iRobotDocs/ATmega168Reference.pdf
-3. Atmel PDIP-40 Package Material Declaration: https://ww1.microchip.com/downloads/en/devicedoc/PDIP-40-PBL.pdf
-4. Atmel PDIP-28 Package Material Declaration: https://ww1.microchip.com/downloads/en/devicedoc/PDIP-28-PNM.pdf
+We cannot compare these numbers directly because the voltage is different. For a fair comparison, both should be measured under the same conditions.
