@@ -1,8 +1,9 @@
+What type of architecture did both computers have? Were they
+accumulator based, register based, stack based, memory-to-memory or
+some other architectures?
+
 ATmega16 and ATmega168 architecture
 
-Both ATmega16 and ATmega168 use a register-based AVR architecture. Each has 32 general-purpose 8-bit registers. Arithmetic and logic operations normally use values from registers and store the result in a register.
-Both also use a Harvard architecture, with separate memories and buses for program instructions and data. This describes how memory is organised, while register-based describes how the processor handles operations.
+Both ATmega16 and ATmega168 use a register-based AVR architecture. Each has 32 general-purpose 8-bit registers. They use these registers for arithmetic and logic operations and store the results in a register.
 
-Sources:
-https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
-https://ptolemy.berkeley.edu/projects/chess/eecs124/iRobotDocs/ATmega168Reference.pdf
+Both also use Harvard architecture. This means they have separate memories and buses for program instructions and data.
