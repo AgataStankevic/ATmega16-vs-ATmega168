@@ -5,24 +5,18 @@ Large Scale Integration (LSI), Very Large Scale Integration (VLSI),
 modern microprocessors)? What where the physical characteristics of
 the equipment (weight, size, power consumption)?
 
-ATmega16 and ATmega168
-
-ATmega16 and ATmega168 are both 8-bit microcontrollers. They use AVR architecture and are made using CMOS technology. Each chip has a processor, memory and parts for connecting other devices.
+ATmega16 and ATmega168 are 8-bit microcontrollers made using CMOS technology. Both have a processor and memory.
 
 Size and weight
 
-Their size depends on the package. ATmega16 comes in packages with 40 or 44 pins. ATmega168 comes with 28 or 32 pins.
+The size of ATmega16 and ATmega168 depends on the package. For example, one ATmega16 package is about 52.58 × 13.97 mm and weighs 6.63 g. One ATmega168 package is about 34.80 × 7.49 mm and weighs 1.99 g.
 
-A 40-pin PDIP package for ATmega16 is about 52.58 × 13.97 mm and weighs about 6.63 g. A 28-pin PDIP package for ATmega168 is about 34.80 × 7.49 mm and weighs about 1.99 g.
-
-Comparing these two packages, the ATmega168 package is about 70% lighter. Its body area is about 64.5% smaller. The weight can vary between packages.
+In this example, the ATmega168 package is smaller and about 70% lighter.
 
 Power consumption
 
-ATmega16L uses about 1.1 mA when running at 1 MHz, 3 V and 25°C. This is about 3.3 mW of power. In idle mode it uses about 0.35 mA, and in power-down mode less than 1 µA.
+ATmega16L uses about 3.3 mW of power at 1 MHz and 3 V.
 
-These numbers are for ATmega16L. The standard ATmega16 needs 4.5–5.5 V.
+ATmega168V uses about 0.432 mW of power at 1 MHz and 1.8 V.
 
-ATmega168V uses about 240 µA when running at 1 MHz and 1.8 V. This is about 0.432 mW of power.
-
-We cannot compare these numbers directly because the voltage is different. For a fair comparison, both should be measured under the same conditions.
+In this example, ATmega168V uses less power, but it runs at a lower voltage. So we cannot say exactly how they would compare under the same conditions.
