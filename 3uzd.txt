@@ -1,0 +1,6 @@
+Were they zero-address, one-address, two-address, three-address or
+four address machines?
+
+Both ATmega16 and ATmega168 mainly use two-address instructions. For example, ADD R16, R17 adds the values of two registers and puts the result in R16.
+
+They also have instructions with one operand, such as INC R16, and instructions with no written operands, such as NOP.
