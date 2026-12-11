@@ -1,0 +1,19 @@
+Were the flags used in the architectures? What flags were there?
+
+Both ATmega16 and ATmega168 use the same eight flags stored in the 8-bit Status Register (SREG).
+
+C (Carry) – indicates a carry or borrow during arithmetic operations.
+
+Z (Zero) – indicates that the result is zero.
+
+N (Negative) – indicates that the most significant bit of the result is 1.
+
+V (Overflow) – indicates overflow during signed arithmetic operations.
+
+S (Sign) – determines the sign condition of the result (N XOR V).
+
+H (Half Carry) – indicates a carry between the lower and upper four bits.
+
+T (Bit Copy Storage) – temporarily stores a single bit.
+
+I (Global Interrupt Enable) – enables or disables interrupts globally.
