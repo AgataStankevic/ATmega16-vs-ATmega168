@@ -1,0 +1,10 @@
+What were the registers in both architectures? Did they have
+registers at all? Were they general purpose registers or specialised
+ones? How many registers did each architecture have? What were the
+widths of these registers?
+
+ATmega16 and ATmega168 each have 32 general-purpose registers (R0–R31). Each register is 8 bits wide. These registers are used to temporarily store data and perform calculations.
+
+Six registers can be used in pairs to form three 16-bit registers: X, Y and Z. They are used to address data in memory.
+
+Both microcontrollers also have special-purpose registers. For example, the Status Register stores flags, while the Stack Pointer keeps track of the position of the stack in memory.
