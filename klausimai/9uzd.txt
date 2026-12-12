@@ -1,0 +1,13 @@
+What was the ISA of each architecture? How many instructions did
+each architecture have? What were the classes of the instructions?
+What instructions formats did each architecture support? Provide
+examples of some 8-16 instructions. What instructions were similar in
+both architectures? Which instructions were different?
+
+Both chips use the 8-bit AVR RISC instruction set. Their data sheets list 131 instructions each. Most instructions are 16 bits long. Some, such as JMP and LDS, are 32 bits long. Instructions can take registers, constants or addresses as operands, and some take no explicit operands.
+
+Both chips support ADD (add), SUB (subtract), MUL (multiply), AND (logical AND), OR (logical OR), LD (load), ST (store), MOV (copy between registers), RJMP (relative jump) and NOP (do nothing). These examples cover arithmetic, logic, data transfer, program flow and CPU control. Both chips also have bit operations such as BSET for setting a status flag. Microchip lists both chips under the same AVR core and gives the same list of unsupported instructions, so its comparison shows no difference in instruction availability.
+
+https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
+https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
+https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/ReferenceManuals/AVR-InstructionSet-Manual-DS40002198.pdf
