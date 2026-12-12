@@ -1,0 +1,6 @@
+(optional) are there emulators available for both architectures?
+If you find some, provide their URLs and/or publication metadata.
+
+Yes. The SimulAVR 1.0 manual lists both ATmega16 and ATmega168 as supported devices. It can run AVR programs on a computer without the physical chip. Coverage of peripherals depends on the simulator model.
+
+https://nongnu.uib.no/simulavr/manual-1.0.pdf
