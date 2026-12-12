@@ -1,0 +1,11 @@
+What data types did each architecture support on instruction
+level? Was fixed point or floating point supported by hardware and
+how? Where integers sign-magnitude, one's complement, two's
+complement? What other "exotic" data types did architecture support
+(decimal numbers, complex numbers, etc.)?
+
+Both chips handle signed and unsigned 8-bit integers. Signed integers use two's complement. The hardware can multiply two 8-bit values and produce a 16-bit result. The FMUL instructions also support fractional fixed-point multiplication. Floating-point, decimal and complex arithmetic have no dedicated instructions and are handled in software.
+
+https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
+https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
+https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/ReferenceManuals/AVR-InstructionSet-Manual-DS40002198.pdf
