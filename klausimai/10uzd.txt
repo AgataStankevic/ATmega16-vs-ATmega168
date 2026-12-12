@@ -1,0 +1,10 @@
+What were the addressing modes supported by each architecture?
+Which modes were similar, and which were different?
+
+Both chips support register operands and constants written directly in the instruction. They can address data directly or through the X, Y and Z registers. Y and Z also support an offset. Indirect addressing can decrease a pointer before access or increase it after access. Both can read Flash through Z and use direct, relative or indirect jumps.
+
+The main practical difference is the I/O map. ATmega168 has an extended I/O area that is reached with data-memory instructions such as LDS and STS. IN and OUT only reach the standard I/O area.
+
+https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
+https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
+https://ww1.microchip.com/downloads/aemDocuments/documents/MCU08/ProductDocuments/ReferenceManuals/AVR-InstructionSet-Manual-DS40002198.pdf
