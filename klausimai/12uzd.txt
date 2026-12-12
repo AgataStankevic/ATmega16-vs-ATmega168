@@ -1,0 +1,10 @@
+Were interrupts supported for each architecture? How was the
+interrupt support similar, and how was it different in both
+architectures?
+
+Both chips support interrupts from sources such as external signals, timers and serial interfaces. When an enabled interrupt occurs, the CPU saves the return address and jumps to the handler for that source.
+
+ATmega16 has three dedicated external interrupt inputs (INT0, INT1 and INT2). ATmega168 has two (INT0 and INT1) and also has three groups of pin-change interrupts.
+
+https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
+https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
