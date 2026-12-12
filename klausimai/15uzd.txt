@@ -1,0 +1,6 @@
+Did the architectures use cache memory? If yes, how much?
+
+Neither chip has a CPU cache. Both fetch instructions from internal Flash and use internal SRAM for working data.
+
+https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
+https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
