@@ -1,0 +1,12 @@
+What were the typical application areas of each architecture? How
+were they used? Describe briefly (on paragraph) one particular
+installation of each architecture.
+
+Both chips were used in small embedded projects, including automation and electronics prototyping.
+
+The ATmega16 was used on the Olimex AVR-IO-M16 automation board. The board has four isolated inputs, four relay outputs and an RS-232 port. Olimex provides a demo that lets a PC read inputs and control the relays over that port.
+
+The ATmega168 was used on the Arduino Diecimila prototyping board. The board runs the chip at 16 MHz and lets users upload programs over USB. Its digital and analog pins can connect to devices such as switches, LEDs and sensors.
+
+https://www.olimex.com/Products/AVR/Development/AVR-IO-M16/
+https://docs.arduino.cc/retired/boards/arduino-diecimila
