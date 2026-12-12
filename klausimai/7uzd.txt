@@ -1,0 +1,12 @@
+What was the memory layout of each system? Was address space
+continuous, or was it segmented, paged, subdivided into banks? What was
+the (effective) width of the address? What was the maximum possible
+amount of memory in each system? What was the typical amount of memory
+with which the system was used?
+
+Both chips come with 16 KB of Flash for programs, 1 KB of SRAM for working data and 512 bytes of EEPROM for data that must survive a power cut. These are the standard and maximum built-in amounts. Neither chip has a dedicated external memory bus.
+
+Flash has its own address space. The 13-bit program counter addresses 8,192 words. EEPROM has a separate 9-bit byte address. The data space uses 16-bit addresses, but 11 bits cover the implemented range on both chips. Each chip has one continuous SRAM block with no bank switching. It runs from 0x0060 to 0x045F on the ATmega16 and from 0x0100 to 0x04FF on the ATmega168. The ATmega168 uses the extra space before SRAM for I/O registers.
+
+https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
+https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
