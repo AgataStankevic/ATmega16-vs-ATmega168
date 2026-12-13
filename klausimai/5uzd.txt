@@ -1,6 +1,6 @@
 Were the flags used in the architectures? What flags were there?
 
-Both ATmega16 and ATmega168 use the same eight flags stored in the 8-bit Status Register (SREG).
+Both ATmega16 and ATmega168 have the same eight bits in the 8-bit Status Register (SREG). Six are arithmetic status flags, while T stores a bit and I controls interrupts (Atmel, 2010; Microchip, 2018).
 
 C (Carry) – indicates a carry or borrow during arithmetic operations.
 
@@ -17,3 +17,6 @@ H (Half Carry) – indicates a carry between the lower and upper four bits.
 T (Bit Copy Storage) – temporarily stores a single bit.
 
 I (Global Interrupt Enable) – enables or disables interrupts globally.
+
+https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
+https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
