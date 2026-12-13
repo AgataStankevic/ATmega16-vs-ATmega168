@@ -3,4 +3,7 @@ four address machines?
 
 Both ATmega16 and ATmega168 mainly use two-address instructions. For example, ADD R16, R17 adds the values of two registers and puts the result in R16.
 
-They also have instructions with one operand, such as INC R16, and instructions with no written operands, such as NOP.
+They also have instructions with one operand, such as INC R16, and instructions with no written operands, such as NOP (Atmel, 2010; Microchip, 2018).
+
+https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
+https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
