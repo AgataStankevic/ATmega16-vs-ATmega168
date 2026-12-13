@@ -1,6 +1,6 @@
 What were the I/O capabilities of each architecture?
 
-Both chips have digital inputs and outputs, a 10-bit analog-to-digital converter, three timers and USART, SPI and TWI (I2C) interfaces. ATmega16 has 32 general-purpose I/O lines, four PWM channels and eight analog input channels. ATmega168 has 23 general-purpose I/O lines, six PWM channels and six or eight analog input channels, depending on the package.
+Both chips have digital inputs and outputs, a 10-bit analog-to-digital converter, three timers and USART, SPI and TWI (I2C) interfaces. ATmega16 has 32 general-purpose I/O lines, four PWM channels and eight analog input channels. ATmega168 has 23 general-purpose I/O lines, six PWM channels and six or eight analog input channels, depending on the package (Atmel, 2010; Microchip, 2018).
 
 https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
 https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
