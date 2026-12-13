@@ -5,18 +5,24 @@ Large Scale Integration (LSI), Very Large Scale Integration (VLSI),
 modern microprocessors)? What where the physical characteristics of
 the equipment (weight, size, power consumption)?
 
-ATmega16 and ATmega168 are 8-bit microcontrollers made using CMOS technology. Both have a processor and memory.
+ATmega16 and ATmega168 are 8-bit microcontrollers made using CMOS technology. Both are integrated circuits with a processor and memory (Atmel, 2010; Microchip, 2018).
 
 Size and weight
 
-The size of ATmega16 and ATmega168 depends on the package. For example, one ATmega16 package is about 52.58 × 13.97 mm and weighs 6.63 g. One ATmega168 package is about 34.80 × 7.49 mm and weighs 1.99 g.
+The size of ATmega16 and ATmega168 depends on the package. For example, the 40-pin PDIP package for ATmega16 has maximum body dimensions of about 52.58 × 13.97 mm. The 28-pin PDIP package for ATmega168 has maximum body dimensions of about 34.80 × 7.49 mm. Representative package weights are about 6.63 g and 1.99 g respectively (Atmel, 2016a; Atmel, 2016b).
 
 In this example, the ATmega168 package is smaller and about 70% lighter.
 
 Power consumption
 
-ATmega16L uses about 3.3 mW of power at 1 MHz and 3 V.
+ATmega16L uses about 3.3 mW in active mode at 1 MHz, 3 V and 25°C (Atmel, 2010).
 
-ATmega168V uses about 0.432 mW of power at 1 MHz and 1.8 V.
+ATmega168V uses about 0.432 mW in active mode at 1 MHz and 1.8 V (Microchip, 2018).
 
 In this example, ATmega168V uses less power, but it runs at a lower voltage. So we cannot say exactly how they would compare under the same conditions.
+
+https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
+https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
+
+https://ww1.microchip.com/downloads/en/devicedoc/PDIP-40-PBL.pdf
+https://ww1.microchip.com/downloads/en/devicedoc/PDIP-28-PNM.pdf
