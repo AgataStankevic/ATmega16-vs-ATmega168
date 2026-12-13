@@ -3,9 +3,9 @@ it (still) available, what application domains did it target? What
 compilers and programming tools (debuggers, profilers, assemblers) did
 architectures have? What software libraries were available?
 
-Public tools and example programs are still available for both chips. Examples include the Olimex control demo for ATmega16 and the Arduino software for Diecimila with ATmega168. They cover tasks such as reading sensors, controlling outputs and communicating with a PC. There is no reliable total count of programs written for either chip.
+Public tools and example programs are still available for both chips. Examples include the Olimex control demo for ATmega16 and the Arduino software for Diecimila with ATmega168. They cover tasks such as reading sensors, controlling outputs and communicating with a PC. There is no reliable total count of programs written for either chip (Olimex, n.d.; Arduino, n.d.).
 
-The AVR tools include AVR-GCC for C and C++, the GNU assembler, GDB for debugging and AVR-LibC for standard functions and hardware access. Microchip Studio also supports AVR development and debugging. Its simulator can count clock cycles to help measure how long a piece of code takes.
+The AVR tools include AVR-GCC for C and C++, the GNU assembler, GDB for debugging and AVR-LibC for standard functions and hardware access. Microchip Studio also supports AVR development and debugging. Its simulator can count clock cycles to help measure how long a piece of code takes (Microchip, n.d.).
 
 https://www.olimex.com/Products/AVR/Development/AVR-IO-M16/
 https://docs.arduino.cc/retired/boards/arduino-diecimila
