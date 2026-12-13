@@ -6,4 +6,7 @@ ATmega16 and ATmega168 architecture
 
 Both ATmega16 and ATmega168 use a register-based AVR architecture. Each has 32 general-purpose 8-bit registers. They use these registers for arithmetic and logic operations and store the results in a register.
 
-Both also use Harvard architecture. This means they have separate memories and buses for program instructions and data.
+Both also use Harvard architecture. This means they have separate memories and buses for program instructions and data (Atmel, 2010; Microchip, 2018).
+
+https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
+https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
