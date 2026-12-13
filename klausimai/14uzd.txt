@@ -2,7 +2,7 @@ What was the speed of each system? How did clock frequencies, clock
 cycles per instruction, instruction rates compare? Which system was
 faster?
 
-The standard ATmega16 runs at up to 16 MHz and the standard ATmega168 at up to 20 MHz. Many instructions take one clock cycle. For example, ADD takes one cycle and MUL takes two on both chips. The peak rates are about 16 and 20 million instructions per second, respectively. ATmega168 can be faster because it can run at a higher clock speed. The actual rate depends on the program.
+The standard ATmega16 runs at up to 16 MHz and the standard ATmega168 at up to 20 MHz. Many instructions take one clock cycle. For example, ADD takes one cycle and MUL takes two on both chips. The peak rates are about 16 and 20 million instructions per second, respectively. ATmega168 can be faster because it can run at a higher clock speed. The actual rate depends on the program (Atmel, 2010; Microchip, 2018).
 
 https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
 https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
