@@ -1,6 +1,6 @@
 Was virtual memory supported, and how? Was it paged or segmented?
 
-Neither chip supports virtual memory. Programs use physical addresses directly. Flash is written in pages, but those pages are used for programming the chip and do not provide virtual memory.
+Neither chip supports virtual memory. Programs use physical addresses directly. Flash is written in pages, but those pages are used for programming the chip and do not provide virtual memory (Atmel, 2010; Microchip, 2018).
 
 https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
 https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
