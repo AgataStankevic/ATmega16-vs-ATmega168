@@ -1,3 +1,6 @@
 What was the data width (machine word) of each architecture?
 
-ATmega16 and ATmega168 are both 8-bit microcontrollers. Their data word size is 8 bits.
+ATmega16 and ATmega168 are both 8-bit microcontrollers. Their data word size is 8 bits. Program memory is organised into 16-bit words, and instructions can be 16 or 32 bits long (Atmel, 2010; Microchip, 2018).
+
+https://ww1.microchip.com/downloads/en/DeviceDoc/doc2466.pdf
+https://www.microchip.com/content/dam/mchp/documents/OTH/ProductDocuments/DataSheets/ATmega48_88_168_megaAVR-Data-Sheet-40002074.pdf
